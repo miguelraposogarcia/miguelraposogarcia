@@ -6,7 +6,7 @@
 An ASIR (Advanced Vocational Training in Network Systems Administration) student motivated, learning and focused on managing and maintaining computer systems and networks. I am developing skills in system administration, cybersecurity, database management, and troubleshooting. I am detail-oriented, enjoys solving technical problems, prepared to work in IT environments where reliability and efficiency are essential.
 
 * 🌍  I'm based in Murcia, Spain
-* 🖥️  See my portfolio at [LinkedIn/miguelraposog](https://www.linkedin.com/in/miguel-raposo-garc%C3%ADa-a45a863b9/)
+* 🖥️  See my portfolio at [LinkedIn/miguelraposogarcia](https://www.linkedin.com/in/miguelraposog/)
 * ✉️  You can contact me at [mgarciaraposo@gmail.com](mailto:mgarciaraposo@gmail.com)
 * 🧠  I'm currently learning ASIR
 * 👥  I'm looking to collaborate on assembling computers and providing guidance in selecting appropriate components. Also in network administration and infrastructure management.
@@ -17,9 +17,5 @@ An ASIR (Advanced Vocational Training in Network Systems Administration) student
 
 ### Socials
 
-<p align="left"> <a href="https://www.github.com/miguelraposog" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a> <a href="https://www.linkedin.com/in/miguel-raposo-garc%C3%ADa-a45a863b9/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /> </picture> </a></p>
-### Badges
+<p align="left"> <a href="https://www.github.com/miguelraposog" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a> <a href="https://www.linkedin.com/in/miguelraposog/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /> </picture> </a></p>
 
-<b>My GitHub Stats</b>
-
-<a href="http://www.github.com/miguelraposog"><img src="https://github-readme-stats.vercel.app/api?username=miguelraposog&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="miguelraposog's GitHub stats" /></a>
